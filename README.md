@@ -21,7 +21,7 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 
 | Lust auf … | Projekt | Einstieg |
 | --- | --- | --- |
-| 📚 Schulalltag organisieren | Prüfungs-Countdown · Android | [Beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15) |
+| 📚 Schulalltag organisieren | Prüfungs-Countdown · Android | [App-Ansichten](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) |
 | 🧰 Lokale Konten verwalten | Codex Simple Accounts · Windows | [Windows-Vorschau und Prüfsummen](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) |
 | 🛰️ Ein kleines Arcade-Spiel | Orbit Defender · .NET | [Spielmenü ansehen](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png) |
 | 🌍 Daten und Modelle erkunden | CO₂-Datenanalyse · Python | [Notebooks & Anleitung](https://github.com/Momik-jpg/LB259#readme) |
@@ -35,7 +35,7 @@ Eine Android-App für Prüfungen, Stundenplan und Erinnerungen. Dazu kommen Widg
 
 **Technischer Schwerpunkt:** zeitabhängige Abläufe, Delta-Sync und lokal verschlüsselte iCal-Links.
 
-[Code & Einrichtung](https://github.com/Momik-jpg/TestColdown#readme) · [Android-Beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15)
+[App-Ansichten ohne Installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Code & Einrichtung](https://github.com/Momik-jpg/TestColdown#readme) · [Android-Beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15)
 
 ### 🧰 [Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts)
 **Lokale Windows-Werkzeuge · C# / .NET**
@@ -99,7 +99,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 
 ### Selected projects
 
-- **[Exam Countdown](https://github.com/Momik-jpg/TestColdown):** an Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs. [Android beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15).
+- **[Exam Countdown](https://github.com/Momik-jpg/TestColdown):** an Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs. [App screenshots, no installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Android beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15).
 - **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned Windows preview and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme).
 - **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered menu preview with sample scores](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png).
 - **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts.
