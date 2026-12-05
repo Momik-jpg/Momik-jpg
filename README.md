@@ -13,7 +13,7 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 
 **Mein Fokus:** Kotlin und Android · C# und .NET · Python für Datenanalyse
 
-[Projekte ansehen](#user-content-projekte) · [Alle Repositories](https://github.com/Momik-jpg?tab=repositories) · [Kontakt über GitHub](https://github.com/Momik-jpg)
+[Projekte ansehen](#user-content-projekte) · [Alle Repositories](https://github.com/Momik-jpg?tab=repositories)
 
 <a name="projekte"></a>
 
@@ -70,7 +70,7 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 Ich arbeite auch an bestehenden Open-Source-Projekten mit:
 
-- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** Im Review habe ich fehlerhafte OpenAPI-Referenzen und einen Fehler bei verschachtelten Referenzen zwischen Dateien gefunden. Vor dem Merge ergänzte der Maintainer Korrekturen und Regressionstests.
+- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** Im Review habe ich fehlerhafte OpenAPI-Referenzen und einen Fehler bei verschachtelten Referenzen zwischen Dateien gefunden. Vor dem Merge ergänzte der Maintainer Korrekturen und [Regressionstests](https://github.com/worldline/devview/commit/fa78338).
 - **[UMR · Java / Forge](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod):** gemeinsames Minecraft-Mod-Projekt mit Aleksandar Nikolic. Ich habe die Client-Registrierung vom gemeinsamen Mod-Einstieg getrennt und die Grenze mit [Regressionstests](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod/pull/3) abgesichert.
 
 Kleine Beiträge zählen für mich, wenn sie das Projekt verständlicher, zuverlässiger oder leichter wartbar machen.
@@ -106,7 +106,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 
 ### Open-source participation
 
-- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** I found two reference-resolution defects in review. The maintainer added fixes and regression tests before merging.
+- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** I found two reference-resolution defects in review. The maintainer added fixes and [regression tests](https://github.com/worldline/devview/commit/fa78338) before merging.
 - **[UMR · Java / Forge](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod/pull/3):** a Minecraft mod built with Aleksandar Nikolic. I separated client-only registration from the common entry point and added regression tests.
 
 ### How I work
