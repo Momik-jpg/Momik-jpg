@@ -1,4 +1,5 @@
 <picture>
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/profile-header-mobile.webp">
   <source media="(max-width: 600px)" srcset="assets/profile-header-mobile.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-workspace-hq.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-workspace-light.png">
@@ -22,7 +23,7 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 - [Prüfungs-Countdown: App-Ansichten](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten)
 - [Codex Simple Accounts: Windows-Vorschau](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme)
 - [Orbit Defender: Spielszene](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png)
-- [CO₂-Analyse: Modellvergleich](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg)
+- [CO₂-Analyse: Modellvergleich](https://github.com/Momik-jpg/LB259/blob/5a3d0439e24c8125a74b9f072fda56aaa61aaa06/plots/country-holdout-sensitivity.svg)
 
 <sub>Von der kleinen Idee bis zum überprüfbaren Ergebnis 🌱</sub>
 
@@ -66,12 +67,12 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 **Grenze:** Das Demo-Sample mit 1'000 Zeilen ist nicht repräsentativ; die Ergebnisse sind keine belastbare globale Emissionsprognose.
 
-[Ergebnisse für fünf Länderaufteilungen](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg) · [Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierung mit einfacher Vergleichsmethode (PR)](https://github.com/Momik-jpg/LB259/pull/3)
+[Ergebnisse für fünf Länderaufteilungen](https://github.com/Momik-jpg/LB259/blob/5a3d0439e24c8125a74b9f072fda56aaa61aaa06/plots/country-holdout-sensitivity.svg) · [Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierung mit einfacher Vergleichsmethode (PR)](https://github.com/Momik-jpg/LB259/pull/3)
 
 ### Zwei weitere Einblicke ohne Installation
 
 - **ToDo Manager · C#**: [Konsolen-Demo](https://github.com/Momik-jpg/todo-manager-console/blob/2c97756308c918c14d1f8609d52dfb59c1328247/docs/demo-transcript.md) zeigt Suchen, Filtern und einen temporären Demo-Eintrag.
-- **Heimatschutz-Arbeitsliste**: [Bildschirmfoto aus dem Test](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/6209d693fee3e2da471911906c0d18a1e8fb1680/docs/arbeitsliste-vorschau.md) zeigt Suche und Fallstatus mit fiktiven Baugesuchen.
+- **Heimatschutz-Arbeitsliste · Node.js / SQLite**: [Bildschirmfoto](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/6209d693fee3e2da471911906c0d18a1e8fb1680/docs/arbeitsliste-vorschau.md) · [Geprüfter Ablauf mit fiktiven Fällen](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47658322852) · [Lokale Demo (Prüfstand)](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28).
 
 ## Gemeinsam besser bauen 🌿
 
@@ -109,12 +110,12 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 - **[Exam Countdown](https://github.com/Momik-jpg/TestColdown):** an Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs. [App screenshots, no installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Android beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15). [Encrypted `.ecbkp` export after rotation and verified restore](https://github.com/Momik-jpg/TestColdown/actions/runs/47621111124/job/145993377003) on an Android 14 emulator with fictional data, separate from the beta release.
 - **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned v1.6.0 test installer and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts/releases/tag/v1.6.0). [145 Windows tests and 57 offline tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47620746260/job/145991027007) in the combined review build, including current screen-reader labels after profile renames. Not the same build as the installer above.
 - **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered gameplay preview (CI)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png).
-- **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts. [Results for five country splits](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg).
+- **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts. [Results for five country splits](https://github.com/Momik-jpg/LB259/blob/5a3d0439e24c8125a74b9f072fda56aaa61aaa06/plots/country-holdout-sensitivity.svg).
 
 ### Two more previews, no installation
 
 - **ToDo Manager · C#**: [Console transcript](https://github.com/Momik-jpg/todo-manager-console/blob/2c97756308c918c14d1f8609d52dfb59c1328247/docs/demo-transcript.md) covering search, filtering and a temporary demo task.
-- **Heritage-protection worklist**: [Browser screenshot](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/6209d693fee3e2da471911906c0d18a1e8fb1680/docs/arbeitsliste-vorschau.md) using fictional planning applications.
+- **Heritage-protection worklist · Node.js / SQLite**: [Browser screenshot](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/6209d693fee3e2da471911906c0d18a1e8fb1680/docs/arbeitsliste-vorschau.md) · [Verified flow with fictional cases](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47658322852) · [Local demo from the review build](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28).
 
 ### Open-source participation
 
