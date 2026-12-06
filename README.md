@@ -1,4 +1,5 @@
 <picture>
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/profile-header-mobile.webp">
   <source media="(max-width: 600px)" srcset="assets/profile-header-mobile.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-workspace-hq.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-workspace-light.png">
@@ -24,7 +25,8 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 | 📚 Schulalltag organisieren | Prüfungs-Countdown · Android | [Beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15) |
 | 🧰 Lokale Konten verwalten | Codex Simple Accounts · Windows | [Windows-Vorschau und Prüfsummen](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) |
 | 🛰️ Ein kleines Arcade-Spiel | Orbit Defender · .NET | [Spielmenü ansehen](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png) |
-| 🌍 Daten und Modelle erkunden | CO₂-Datenanalyse · Python | [Notebooks & Anleitung](https://github.com/Momik-jpg/LB259#readme) |
+| 🌍 Daten und Modelle erkunden | CO₂-Datenanalyse · Python | [Modellvergleich ansehen](https://github.com/Momik-jpg/LB259/blob/5a3d0439e24c8125a74b9f072fda56aaa61aaa06/plots/country-holdout-sensitivity.svg) |
+| 🏘️ Baugesuche prüfen | Heimatschutz-Prototyp · Node.js | [Quellen und Arbeitsliste](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme) |
 
 <sub>Von der kleinen Idee bis zum überprüfbaren Ergebnis 🌱</sub>
 
@@ -64,7 +66,14 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 **Grenze:** Das Demo-Sample mit 1'000 Zeilen ist nicht repräsentativ; die Ergebnisse sind keine belastbare globale Emissionsprognose.
 
-[Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierung mit einfacher Vergleichsmethode (PR)](https://github.com/Momik-jpg/LB259/pull/3)
+[Grafik: Modell und Median vergleichen](https://github.com/Momik-jpg/LB259/blob/5a3d0439e24c8125a74b9f072fda56aaa61aaa06/plots/country-holdout-sensitivity.svg) · [Validierung nachrechnen (PR)](https://github.com/Momik-jpg/LB259/pull/3) · [Notebooks](https://github.com/Momik-jpg/LB259#readme)
+
+### 🏘️ [Baugesuche für den Heimatschutz Aargau](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB)
+**Quellen nachvollziehbar auswerten · JavaScript / Node.js / SQLite**
+
+Ein Teamprototyp, der kommunale Baugesuche für die manuelle Prüfung vorsortiert. Im gemeinsamen Prüfstand bleiben Publikationsdatum und Frist unterscheidbar, und begonnene Notizen bleiben beim richtigen Gesuch.
+
+[Code & Projektbeschreibung](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme) · [Gemeinsamer Prüflauf mit Beispieldaten](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) · [Lokale Demo (Entwurf)](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28)
 
 ## Gemeinsam besser bauen 🌿
 
@@ -102,7 +111,9 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 - **[Exam Countdown](https://github.com/Momik-jpg/TestColdown):** an Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs. [Android beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15).
 - **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned Windows preview and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme).
 - **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered menu preview with sample scores](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png).
-- **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts.
+- **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts. [See the holdout comparison](https://github.com/Momik-jpg/LB259/blob/5a3d0439e24c8125a74b9f072fda56aaa61aaa06/plots/country-holdout-sensitivity.svg).
+
+- **[Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB):** a Node.js/SQLite team project for preparing municipal building applications for manual review. The [combined review run](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) uses sample data to verify that dates stay distinguishable and draft notes follow the right case. [Local demo instructions (draft)](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28).
 
 ### Open-source participation
 
