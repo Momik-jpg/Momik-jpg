@@ -14,7 +14,7 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 
 **Mein Fokus:** Kotlin und Android · C# und .NET · Python für Datenanalyse
 
-[Projekte ansehen](#user-content-projekte) · [Alle Repositories](https://github.com/Momik-jpg?tab=repositories)
+[Projekte ansehen](#user-content-projekte) · [NEXUS-Portfolio](https://nexus-sigma-beige.vercel.app/#projekte) · [Alle Repositories](https://github.com/Momik-jpg?tab=repositories)
 
 <a name="projekte"></a>
 
@@ -104,6 +104,8 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 **I'm looking for an IMS application development internship in Switzerland starting August 2027.**
 
 **Focus:** Kotlin and Android · C# and .NET · Python for data analysis
+
+[Browse the NEXUS portfolio](https://nexus-sigma-beige.vercel.app/#projekte) in the lightweight 2D project gallery; 3D is optional.
 
 ### Selected projects
 
