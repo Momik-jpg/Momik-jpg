@@ -72,7 +72,7 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 Ein Teamprototyp, der kommunale Baugesuche für die manuelle Prüfung vorsortiert. Im gemeinsamen Prüfstand bleiben Publikationsdatum und Frist unterscheidbar, und begonnene Notizen bleiben beim richtigen Gesuch.
 
-[Code & Projektbeschreibung](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme) · [Gemeinsamer Prüflauf mit Beispieldaten](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930)
+[Code & Projektbeschreibung](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme) · [Gemeinsamer Prüflauf mit Beispieldaten](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) · [Lokale Demo (Entwurf)](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28)
 
 ## Gemeinsam besser bauen 🌿
 
@@ -112,7 +112,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 - **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered menu preview with sample scores](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png).
 - **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts.
 
-- **[Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB):** a Node.js/SQLite team project for preparing municipal building applications for manual review. The [combined review run](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) uses sample data to verify that dates stay distinguishable and draft notes follow the right case.
+- **[Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB):** a Node.js/SQLite team project for preparing municipal building applications for manual review. The [combined review run](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) uses sample data to verify that dates stay distinguishable and draft notes follow the right case. [Local demo instructions (draft)](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28).
 
 ### Open-source participation
 
