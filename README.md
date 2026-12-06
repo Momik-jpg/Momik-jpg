@@ -19,12 +19,10 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 
 ## Ausgewählte Projekte ✨
 
-| Lust auf … | Projekt | Einstieg |
-| --- | --- | --- |
-| 📚 Schulalltag organisieren | Prüfungs-Countdown · Android | [App-Ansichten](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) |
-| 🧰 Lokale Konten verwalten | Codex Simple Accounts · Windows | [Windows-Vorschau und Prüfsummen](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) |
-| 🛰️ Ein kleines Arcade-Spiel | Orbit Defender · .NET | [Spielszene ansehen](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png) |
-| 🌍 Daten und Modelle erkunden | CO₂-Datenanalyse · Python | [Modellvergleich als Grafik](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg) |
+- [Prüfungs-Countdown: App-Ansichten](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten)
+- [Codex Simple Accounts: Windows-Vorschau](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme)
+- [Orbit Defender: Spielszene](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png)
+- [CO₂-Analyse: Modellvergleich](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg)
 
 <sub>Von der kleinen Idee bis zum überprüfbaren Ergebnis 🌱</sub>
 
