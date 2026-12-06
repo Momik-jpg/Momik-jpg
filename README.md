@@ -44,7 +44,9 @@ Eine unabhängige Windows-App zum Verwalten und Wechseln lokaler Codex-Konten, m
 
 **Technischer Schwerpunkt:** DPAPI-Verschlüsselung, atomarer Austausch der Anmeldung und ein abbrechbarer Wechselablauf.
 
-[Code & Einrichtung](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) · [Unsignierte Windows-Vorschau und Prüfsummen](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) · [Wiederherstellung bei fehlerhaften Einstellungen](https://github.com/Momik-jpg/Codex-Simple-Accounts/pull/4)
+[Code & Einrichtung](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) · [Unsignierte Windows-Vorschau und Prüfsummen](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) · [Wiederherstellung bei fehlerhaften Einstellungen](https://github.com/Momik-jpg/Codex-Simple-Accounts/pull/4).
+
+**Prüfnachweis:** [144 Windows- und 57 Offline-Tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47617381260/job/145980512650) im kombinierten Review-Stand, einschliesslich unvollständiger Profilangaben. Kein neuer Installer.
 
 ### 🛰️ [Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame)
 **Interaktive Spielmechanik · C# / MonoGame**
@@ -105,7 +107,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 ### Selected projects
 
 - **[Exam Countdown](https://github.com/Momik-jpg/TestColdown):** an Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs. [App screenshots, no installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Android beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15). [Verified encrypted `.ecbkp` export and restore](https://github.com/Momik-jpg/TestColdown/actions/runs/47616519788/job/145978789820) on an Android 14 emulator with fictional data, separate from the beta release.
-- **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned Windows preview and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme).
+- **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned Windows preview and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme). [144 Windows tests and 57 offline tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47617381260/job/145980512650) in the combined review build, including malformed profile metadata. Not a new installer.
 - **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered gameplay preview (CI)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png).
 - **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts. [Results for five country splits](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg).
 
