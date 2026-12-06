@@ -23,8 +23,8 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 | --- | --- | --- |
 | 📚 Schulalltag organisieren | Prüfungs-Countdown · Android | [App-Ansichten](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) |
 | 🧰 Lokale Konten verwalten | Codex Simple Accounts · Windows | [Windows-Vorschau und Prüfsummen](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) |
-| 🛰️ Ein kleines Arcade-Spiel | Orbit Defender · .NET | [Spielmenü ansehen](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png) |
-| 🌍 Daten und Modelle erkunden | CO₂-Datenanalyse · Python | [Notebooks & Anleitung](https://github.com/Momik-jpg/LB259#readme) |
+| 🛰️ Ein kleines Arcade-Spiel | Orbit Defender · .NET | [Spielszene ansehen](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png) |
+| 🌍 Daten und Modelle erkunden | CO₂-Datenanalyse · Python | [Modellvergleich als Grafik](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg) |
 
 <sub>Von der kleinen Idee bis zum überprüfbaren Ergebnis 🌱</sub>
 
@@ -53,7 +53,7 @@ Ein Arcade-Spiel mit Gegnern, Kollisionen, steigender Schwierigkeit und persiste
 
 **Mein Beitrag:** Beschädigte oder nicht lesbare Highscore-Dateien werden nicht überschrieben. [Regressionstests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) prüfen, dass die Originaldatei erhalten bleibt und nach der Reparatur neue Scores gespeichert werden können. [16 Tests im Merge-Build](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/38769822549/job/116542392514).
 
-[Gerendertes Spielmenü (Demo-Werte)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png) · [Code, Steuerung & lokaler Start](https://github.com/Momik-jpg/orbit-defender-monogame#readme)
+[Gerenderte Spielszene (CI-Vorschau)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png) · [Spielmenü mit Demo-Werten](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png) · [Code, Steuerung & lokaler Start](https://github.com/Momik-jpg/orbit-defender-monogame#readme)
 
 ### 🌍 [CO₂-Datenanalyse](https://github.com/Momik-jpg/LB259)
 **Modelle kritisch auswerten · Python / scikit-learn / Jupyter**
@@ -64,7 +64,12 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 **Grenze:** Das Demo-Sample mit 1'000 Zeilen ist nicht repräsentativ; die Ergebnisse sind keine belastbare globale Emissionsprognose.
 
-[Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierung mit einfacher Vergleichsmethode (PR)](https://github.com/Momik-jpg/LB259/pull/3)
+[Ergebnisse für fünf Länderaufteilungen](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg) · [Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierung mit einfacher Vergleichsmethode (PR)](https://github.com/Momik-jpg/LB259/pull/3)
+
+### Zwei weitere Einblicke ohne Installation
+
+- **ToDo Manager · C#**: [Konsolen-Demo](https://github.com/Momik-jpg/todo-manager-console/blob/2c97756308c918c14d1f8609d52dfb59c1328247/docs/demo-transcript.md) zeigt Suchen, Filtern und einen temporären Demo-Eintrag.
+- **Heimatschutz-Arbeitsliste**: [Bildschirmfoto aus dem Test](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/6209d693fee3e2da471911906c0d18a1e8fb1680/docs/arbeitsliste-vorschau.md) zeigt Suche und Fallstatus mit fiktiven Baugesuchen.
 
 ## Gemeinsam besser bauen 🌿
 
@@ -101,8 +106,13 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 
 - **[Exam Countdown](https://github.com/Momik-jpg/TestColdown):** an Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs. [App screenshots, no installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Android beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15).
 - **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned Windows preview and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme).
-- **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered menu preview with sample scores](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png).
-- **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts.
+- **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered gameplay preview (CI)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png).
+- **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts. [Results for five country splits](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg).
+
+### Two more previews, no installation
+
+- **ToDo Manager · C#**: [Console transcript](https://github.com/Momik-jpg/todo-manager-console/blob/2c97756308c918c14d1f8609d52dfb59c1328247/docs/demo-transcript.md) covering search, filtering and a temporary demo task.
+- **Heritage-protection worklist**: [Browser screenshot](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/6209d693fee3e2da471911906c0d18a1e8fb1680/docs/arbeitsliste-vorschau.md) using fictional planning applications.
 
 ### Open-source participation
 
