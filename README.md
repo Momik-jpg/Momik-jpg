@@ -1,4 +1,5 @@
 <picture>
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/profile-header-mobile.webp">
   <source media="(max-width: 600px)" srcset="assets/profile-header-mobile.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-workspace-hq.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-workspace-light.png">
