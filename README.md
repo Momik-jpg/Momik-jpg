@@ -55,6 +55,8 @@ Ein Arcade-Spiel mit Gegnern, Kollisionen, steigender Schwierigkeit und persiste
 
 **Mein Beitrag:** Beschädigte oder nicht lesbare Highscore-Dateien werden nicht überschrieben. [Regressionstests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) prüfen, dass die Originaldatei erhalten bleibt und nach der Reparatur neue Scores gespeichert werden können. [16 Tests im Merge-Build](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/38769822549/job/116542392514).
 
+**Bedienung im kleinen Fenster:** Im [automatischen Linux-Fenstertest](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/47751834950) bleiben die Steuerung und alle zehn Demo-Ranglistenplätze auch bei 480 × 640 Pixeln sichtbar.
+
 [Gerendertes Spielmenü (Demo-Werte)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png) · [Code, Steuerung & lokaler Start](https://github.com/Momik-jpg/orbit-defender-monogame#readme)
 
 ### 🌍 [CO₂-Datenanalyse](https://github.com/Momik-jpg/LB259)
