@@ -14,7 +14,7 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 
 **Mein Fokus:** Kotlin und Android · C# und .NET · Python für Datenanalyse
 
-[Projekte ansehen](#user-content-projekte) · [Alle Repositories](https://github.com/Momik-jpg?tab=repositories) · [Kontakt über GitHub](https://github.com/Momik-jpg)
+[Projekte ansehen](#user-content-projekte) · [Alle Repositories](https://github.com/Momik-jpg?tab=repositories)
 
 <a name="projekte"></a>
 
@@ -23,7 +23,7 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 | Lust auf … | Projekt | Einstieg |
 | --- | --- | --- |
 | 📚 Schulalltag organisieren | Prüfungs-Countdown · Android | [Beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15) |
-| 🧰 Lokale Konten verwalten | Codex Simple Accounts · Windows | [Windows-Vorschau und Prüfsummen](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) |
+| 🧰 Lokale Konten verwalten | Codex Simple Accounts · Windows | [Unsignierte Windows-Version 1.6.0](https://github.com/Momik-jpg/Codex-Simple-Accounts/releases/tag/v1.6.0) |
 | 🛰️ Ein kleines Arcade-Spiel | Orbit Defender · .NET | [Spielmenü ansehen](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png) |
 | 🌍 Daten und Modelle erkunden | CO₂-Datenanalyse · Python | [Modellvergleich ansehen](https://github.com/Momik-jpg/LB259/blob/5a3d0439e24c8125a74b9f072fda56aaa61aaa06/plots/country-holdout-sensitivity.svg) |
 | 🏘️ Baugesuche prüfen | Heimatschutz-Prototyp · Node.js | [Quellen und Arbeitsliste](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme) |
@@ -46,7 +46,7 @@ Eine unabhängige Windows-App zum Verwalten und Wechseln lokaler Codex-Konten, m
 
 **Technischer Schwerpunkt:** DPAPI-Verschlüsselung, atomarer Austausch der Anmeldung und ein abbrechbarer Wechselablauf.
 
-[Code & Einrichtung](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) · [Unsignierte Windows-Vorschau und Prüfsummen](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) · [Wiederherstellung bei fehlerhaften Einstellungen](https://github.com/Momik-jpg/Codex-Simple-Accounts/pull/4)
+[Code & Einrichtung](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) · [Windows-Version 1.6.0 mit Prüfsumme (unsigniert)](https://github.com/Momik-jpg/Codex-Simple-Accounts/releases/tag/v1.6.0) · [Wiederherstellung bei fehlerhaften Einstellungen](https://github.com/Momik-jpg/Codex-Simple-Accounts/pull/4)
 
 ### 🛰️ [Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame)
 **Interaktive Spielmechanik · C# / MonoGame**
@@ -109,7 +109,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 ### Selected projects
 
 - **[Exam Countdown](https://github.com/Momik-jpg/TestColdown):** an Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs. [Android beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15).
-- **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned Windows preview and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme).
+- **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned Windows version 1.6.0 and checksum](https://github.com/Momik-jpg/Codex-Simple-Accounts/releases/tag/v1.6.0).
 - **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered menu preview with sample scores](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png).
 - **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts. [See the holdout comparison](https://github.com/Momik-jpg/LB259/blob/5a3d0439e24c8125a74b9f072fda56aaa61aaa06/plots/country-holdout-sensitivity.svg).
 
