@@ -20,9 +20,11 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 
 ## Ausgewählte Projekte ✨
 
+Einblicke ohne Installation:
+
 - [Prüfungs-Countdown: App-Ansichten](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten)
-- [Codex Simple Accounts: Windows-Vorschau](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme)
-- [Orbit Defender: Spielszene](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png)
+- [Codex Simple Accounts: Windows-Tests und Quellstand](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47793281072)
+- [Orbit Defender: Spielszene](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png) · [Rangliste mit Beispielnamen](assets/orbit-defender-menu-qa.png)
 - [CO₂-Analyse: Modellvergleich](https://github.com/Momik-jpg/LB259/blob/b501c84781c5c834b4f387af0b577fa45925ad5a/plots/country-holdout-sensitivity.svg)
 - [Heimatschutz Aargau: lokale Demo mit Beispieldaten](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28)
 
@@ -37,7 +39,7 @@ Eine Android-App für Prüfungen, Stundenplan und Erinnerungen. Dazu kommen Widg
 
 **Geprüft:** Im [Android-14-Emulator](https://github.com/Momik-jpg/TestColdown/actions/runs/47631259131/job/146025156579) wurden eine fiktive Prüfung bei 200 % Schrift im Querformat und der verschlüsselte Backup-Export samt Wiederherstellung nach Neustart geprüft. Das ist ein Testbuild, nicht das Beta-APK.
 
-[App-Ansichten ohne Installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Code & Einrichtung](https://github.com/Momik-jpg/TestColdown#readme) · [Android-Beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15)
+[App-Ansichten ohne Installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Code & Einrichtung](https://github.com/Momik-jpg/TestColdown#readme) · [Android-Beta 15: Download, Prüfsumme und Update-Hinweis](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15)
 
 ### 🧰 [Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts)
 **Lokale Windows-Werkzeuge · C# / .NET**
@@ -59,7 +61,7 @@ Ein Arcade-Spiel mit Gegnern, Kollisionen, steigender Schwierigkeit und persiste
 
 **Bedienung im kleinen Fenster:** Im [Linux-Fenstertest](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/47751834950/job/146406215718) blieben Steuerung und alle zehn Demo-Ranglistenplätze bei 480 × 640 Pixeln sichtbar. Ein separater [Linux-Spieltest mit virtuellem Controller](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/47815793209) prüft die Pause beim Trennen und das bewusste Fortsetzen.
 
-[Gerenderte Spielszene (CI-Vorschau)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png) · [Spielmenü mit Demo-Werten](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png) · [Code, Steuerung & lokaler Start](https://github.com/Momik-jpg/orbit-defender-monogame#readme)
+[Gerenderte Spielszene (CI-Vorschau)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png) · [Gerendertes Ranglistenbild (640 × 360)](assets/orbit-defender-menu-qa.png) · [Code, Steuerung & lokaler Start](https://github.com/Momik-jpg/orbit-defender-monogame#readme)
 
 ### 🌍 [CO₂-Datenanalyse](https://github.com/Momik-jpg/LB259)
 **Modelle kritisch auswerten · Python / scikit-learn / Jupyter**
@@ -118,7 +120,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 
 - **[Exam Countdown](https://github.com/Momik-jpg/TestColdown):** an Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs. [App screenshots, no installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Android beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15). [Android 14 emulator evidence](https://github.com/Momik-jpg/TestColdown/actions/runs/47631259131/job/146025156579) covers 200% text in landscape and encrypted backup/restore with fictional data, separate from the beta release.
 - **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned v1.6.0 test installer and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts/releases/tag/v1.6.0). [145 Windows tests and 57 offline tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47620746260/job/145991027007) in the combined review build, including current screen-reader labels after profile renames. Not the same build as the installer above.
-- **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered gameplay preview (CI)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png). [Linux test with a virtual controller](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/47815793209) verifies pausing on disconnect and intentionally resuming.
+- **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered gameplay preview (CI)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png) · [Rendered leaderboard with fictional names](assets/orbit-defender-menu-qa.png). [Linux test with a virtual controller](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/47815793209) verifies pausing on disconnect and intentionally resuming.
 - **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts. [Results for five country splits](https://github.com/Momik-jpg/LB259/blob/b501c84781c5c834b4f387af0b577fa45925ad5a/plots/country-holdout-sensitivity.svg).
 - **[Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB):** a Node.js/SQLite team project preparing municipal applications for manual review. The [browser check](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47796133643/job/146550217847) covers the local demo at 320 and 390 px using fictional records without live sync. [Draft demo instructions](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28). The separate [deadline review branch](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/tree/qa/heimatschutz-auflage-kontext-2026-12-07) tracks a fictional case from HTML import to the worklist and verifies the correct cutoff in Chromium and WebKit.
 
