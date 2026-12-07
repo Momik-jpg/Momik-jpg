@@ -83,7 +83,7 @@ Ein Teamprototyp, der kommunale Baugesuche für die manuelle Prüfung vorsortier
 
 Ich arbeite auch an bestehenden Open-Source-Projekten mit:
 
-- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** Im Review habe ich fehlerhafte OpenAPI-Referenzen und einen Fehler bei verschachtelten Referenzen zwischen Dateien gefunden. Vor dem Merge ergänzte der Maintainer Korrekturen und Regressionstests.
+- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** Im Review habe ich fehlerhafte OpenAPI-Referenzen und einen Fehler bei verschachtelten Referenzen zwischen Dateien gefunden. Vor dem Merge ergänzte der Maintainer [die Prüfung der Referenzpfade](https://github.com/worldline/devview/commit/ead88d9b31a684622a212b2e668c3602141480f1) und [die relative Auflösung verschachtelter Referenzen](https://github.com/worldline/devview/commit/fa78338cdffe3cadf2dd8cdefb06a241bae7d0b2), jeweils mit Regressionstests.
 - **[UMR · Java / Forge](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod):** gemeinsames Minecraft-Mod-Projekt mit Aleksandar Nikolic. Ich habe die Client-Registrierung vom gemeinsamen Mod-Einstieg getrennt und die Grenze mit [Regressionstests](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod/pull/3) abgesichert.
 
 Kleine Beiträge zählen für mich, wenn sie das Projekt verständlicher, zuverlässiger oder leichter wartbar machen.
@@ -121,7 +121,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 
 ### Open-source participation
 
-- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** I found two reference-resolution defects in review. The maintainer added fixes and regression tests before merging.
+- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** I found two reference-resolution defects in review. The maintainer added [validation of reference paths](https://github.com/worldline/devview/commit/ead88d9b31a684622a212b2e668c3602141480f1) and [resolution relative to the containing document](https://github.com/worldline/devview/commit/fa78338cdffe3cadf2dd8cdefb06a241bae7d0b2), with regression tests, before merging.
 - **[UMR · Java / Forge](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod/pull/3):** a Minecraft mod built with Aleksandar Nikolic. I separated client-only registration from the common entry point and added regression tests.
 
 ### How I work
