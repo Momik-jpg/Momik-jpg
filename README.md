@@ -37,6 +37,8 @@ Eine Android-App für Prüfungen, Stundenplan und Erinnerungen. Dazu kommen Widg
 
 **Technischer Schwerpunkt:** zeitabhängige Abläufe, Delta-Sync und lokal verschlüsselte iCal-Links.
 
+**Geprüft:** Im [Android-14-Emulatortest](https://github.com/Momik-jpg/TestColdown/actions/runs/47631259131) liess sich eine fiktive Prüfung offline speichern, bei 200 % Schrift im Querformat bearbeiten und nach dem Neustart wiederfinden. Geprüft wurde der integrierte Prüfstand, nicht das veröffentlichte Beta-APK.
+
 [Code & Einrichtung](https://github.com/Momik-jpg/TestColdown#readme) · [Android-Beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15)
 
 ### 🧰 [Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts)
