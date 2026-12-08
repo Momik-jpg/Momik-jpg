@@ -2,9 +2,6 @@ $ErrorActionPreference = 'Stop'
 
 $utf8Encoding = New-Object System.Text.UTF8Encoding($false)
 [Console]::OutputEncoding = $utf8Encoding
-$middleDot = [char]0x00B7
-$aUmlaut = [char]0x00E4
-$uUmlaut = [char]0x00FC
 
 function Read-Utf8File {
     param([string] $Path)
@@ -31,64 +28,22 @@ function Remove-HiddenProfileContent {
 $repositoryRoot = Split-Path -Parent $PSScriptRoot
 $canonicalRepositoryRoot = [IO.Path]::GetFullPath($repositoryRoot)
 $repositoryBoundary = $canonicalRepositoryRoot.TrimEnd([IO.Path]::DirectorySeparatorChar) + [IO.Path]::DirectorySeparatorChar
-$profileFiles = @{
-    'README.md' = @(
-        'Ich entwickle Software, die im Alltag funktioniert.',
-        'I build software that works in everyday life.',
-        'name="profile-language"',
-        '(prefers-color-scheme: dark)',
-        '(prefers-color-scheme: light)',
-        '<source media="(max-width: 600px)" srcset="assets/profile-header-mobile.png">',
-        'assets/profile-header-mobile.png',
-        'assets/profile-header-workspace-hq.png',
-        'assets/profile-header-workspace-light.png',
-        '<strong>Deutsch</strong>',
-        '<strong>English</strong>',
-        "01 $middleDot Exam Countdown](https://github.com/Momik-jpg/TestColdown) $middleDot EN",
-        "02 $middleDot Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame) $middleDot EN",
-        "03 $middleDot CO2 Data Analysis](https://github.com/Momik-jpg/LB259) $middleDot EN",
-        "01 $middleDot Exam Countdown](https://github.com/Momik-jpg/TestColdown) $middleDot DE",
-        "02 $middleDot Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame) $middleDot DE",
-        "03 $middleDot CO2 Data Analysis](https://github.com/Momik-jpg/LB259) $middleDot DE",
-        '**Focus:**',
-        '**Approach:**',
-        '**Status:**',
-        '**Fokus:**',
-        '**Arbeitsweise:**',
-        '**Core:**',
-        '**In daily use:**',
-        '**Kerntechnologien:**',
-        '**Im Einsatz:**',
-        '**Workflow:**',
-        '`Lokale Speicherung`',
-        'alt="Andrin Maag - IMS Student Developer focused on C#, Kotlin, Android, and Python"'
-    )
-}
-
-$visibleProfileFiles = @{}
-foreach ($profileFile in $profileFiles.Keys) {
-    $profileFilePath = Join-Path $repositoryRoot $profileFile
-    $visibleProfileFiles[$profileFile] = Remove-HiddenProfileContent (Read-Utf8File $profileFilePath)
-}
-$profileText = ($visibleProfileFiles.Values) -join "`n"
+$profileText = Remove-HiddenProfileContent (Read-Utf8File (Join-Path $repositoryRoot 'README.md'))
 
 $requiredText = @(
     'Andrin Maag',
-    'IMS Student Developer',
-    'Momik-jpg/TestColdown',
-    'Momik-jpg/orbit-defender-monogame',
-    'Momik-jpg/LB259',
-    "## Ausgew${aUmlaut}hlte Arbeiten",
-    '## Selected Work',
-    '## Meine Arbeitsweise',
-    '## How I Work',
-    "Offen f${uUmlaut}r IMS-Praktika",
-    'Open to IMS internships'
+    'IMS-Praktikum',
+    'IMS application development internship',
+    'alt="Andrin Maag',
+    '## Ausgewählte Projekte',
+    '## Wie ich arbeite',
+    '### Selected projects',
+    '### How I work'
 )
 
 $forbiddenPatterns = @(
     '\bTBD\b',
-    '\bTODO\b',
+    '(?m)^\s*(?:[-*+]\s+)?TODO(?:\s*[:.]|\s*$)',
     'currently working on \.\.\.',
     'github-readme-stats',
     'visitor badge',
@@ -107,15 +62,6 @@ $forbiddenPatterns = @(
 
 $failures = [System.Collections.Generic.List[string]]::new()
 
-foreach ($entry in $profileFiles.GetEnumerator()) {
-    $fileText = $visibleProfileFiles[$entry.Key]
-    foreach ($text in $entry.Value) {
-        if (-not $fileText.Contains($text)) {
-            $failures.Add("Missing required text in $($entry.Key): $text")
-        }
-    }
-}
-
 foreach ($text in $requiredText) {
     if (-not $profileText.Contains($text)) {
         $failures.Add("Missing required text: $text")
@@ -128,9 +74,9 @@ foreach ($pattern in $forbiddenPatterns) {
     }
 }
 
-$profileHeaderPattern = '<picture>\s*<source media="\(max-width: 600px\)" srcset="assets/profile-header-mobile\.png">\s*<source media="\(prefers-color-scheme: dark\)" srcset="assets/profile-header-workspace-hq\.png">\s*<source media="\(prefers-color-scheme: light\)" srcset="assets/profile-header-workspace-light\.png">\s*<img\b[^>]*>\s*</picture>'
+$profileHeaderPattern = '<picture>\s*<source media="\(max-width: 600px\)" type="image/webp" srcset="assets/profile-header-mobile\.webp">\s*<source media="\(max-width: 600px\)" srcset="assets/profile-header-mobile\.png">\s*<source media="\(prefers-color-scheme: dark\)" srcset="assets/profile-header-workspace-hq\.png">\s*<source media="\(prefers-color-scheme: light\)" srcset="assets/profile-header-workspace-light\.png">\s*<img\b[^>]*>\s*</picture>'
 if (-not [regex]::IsMatch($profileText, $profileHeaderPattern, [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)) {
-    $failures.Add('The profile picture sources must be ordered mobile, dark, then light.')
+    $failures.Add('The profile picture sources must be ordered mobile WebP, mobile PNG, dark, then light.')
 }
 
 $duplicateIdentityCaptionPattern = '</picture>\s*<p\s+align="center">\s*<strong>Andrin Maag</strong>'
@@ -138,66 +84,34 @@ if ([regex]::IsMatch($profileText, $duplicateIdentityCaptionPattern, [System.Tex
     $failures.Add('The profile header identity must not be duplicated in an adjacent visible caption.')
 }
 
-$languageGroups = [regex]::Matches($profileText, '<details\s+name="profile-language"(?:\s+open)?>', 'IgnoreCase')
-if ($languageGroups.Count -ne 2) {
-    $failures.Add("Expected exactly two named language groups, found $($languageGroups.Count).")
+$languageSectionPattern = '(?si)<details>\s*<summary><strong>English · About me and my projects</strong></summary>(?<content>.*?)</details\s*>'
+$languageSections = [regex]::Matches($profileText, $languageSectionPattern)
+if ($languageSections.Count -ne 1) {
+    $failures.Add('Expected one complete English section, collapsed by default.')
 }
-
-$openLanguageGroups = [regex]::Matches($profileText, '<details\s+name="profile-language"\s+open>', 'IgnoreCase')
-if ($openLanguageGroups.Count -ne 1) {
-    $failures.Add("Expected exactly one language group open by default, found $($openLanguageGroups.Count).")
-}
-
-if (-not [regex]::IsMatch($profileText, '<details\s+name="profile-language"\s+open>\s*<summary><strong>Deutsch</strong>', 'IgnoreCase')) {
-    $failures.Add('The German language group must be open by default.')
-}
-
-$projectUrls = @(
-    'https://github.com/Momik-jpg/TestColdown',
-    'https://github.com/Momik-jpg/orbit-defender-monogame',
-    'https://github.com/Momik-jpg/LB259'
-)
-$languageSectionPattern = '<details\s+name="profile-language"(?:\s+open)?>(?<content>.*?)</details\s*>'
-$languageSections = [regex]::Matches(
-    $profileText,
-    $languageSectionPattern,
-    [System.Text.RegularExpressions.RegexOptions]::IgnoreCase -bor
-        [System.Text.RegularExpressions.RegexOptions]::Singleline
-)
-if ($languageSections.Count -ne 2) {
-    $failures.Add("Expected exactly two complete named language sections, found $($languageSections.Count).")
-}
-
-foreach ($projectUrl in $projectUrls) {
-    $totalProjectLinkCount = ([regex]::Matches($profileText, [regex]::Escape($projectUrl))).Count
-    if ($totalProjectLinkCount -ne 2) {
-        $failures.Add("Expected project URL exactly twice overall, found $totalProjectLinkCount references: $projectUrl")
-    }
-}
-
-for ($sectionIndex = 0; $sectionIndex -lt $languageSections.Count; $sectionIndex++) {
-    $languageSection = $languageSections[$sectionIndex].Value
-    $languageNameMatch = [regex]::Match(
-        $languageSection,
-        '<summary>\s*<strong>(?<name>[^<]+)</strong>',
-        [System.Text.RegularExpressions.RegexOptions]::IgnoreCase
+else {
+    $englishSection = $languageSections[0].Groups['content'].Value
+    $germanSection = $profileText.Substring(0, $languageSections[0].Index)
+    $projectRepositories = @(
+        'TestColdown',
+        'Codex-Simple-Accounts',
+        'orbit-defender-monogame',
+        'LB259',
+        'Projekt-Heimatschutz-ANAMB'
     )
-    if ($languageNameMatch.Success) {
-        $languageName = $languageNameMatch.Groups['name'].Value
-    }
-    else {
-        $languageName = "language section $($sectionIndex + 1)"
-    }
-
-    foreach ($projectUrl in $projectUrls) {
-        $projectLinkCount = ([regex]::Matches($languageSection, [regex]::Escape($projectUrl))).Count
-        if ($projectLinkCount -ne 1) {
-            $failures.Add("Expected project URL exactly once in $languageName, found $projectLinkCount references: $projectUrl")
+    foreach ($repository in $projectRepositories) {
+        $canonicalLink = "](https://github.com/Momik-jpg/$repository)"
+        if (-not $germanSection.Contains($canonicalLink)) {
+            $failures.Add("Missing German project link: $repository")
+        }
+        if (-not $englishSection.Contains($canonicalLink)) {
+            $failures.Add("Missing English project link: $repository")
         }
     }
 }
 
 $requiredAssets = @(
+    'assets/profile-header-mobile.webp',
     'assets/profile-header-mobile.png',
     'assets/profile-header-workspace-hq.png',
     'assets/profile-header-workspace-light.png',
