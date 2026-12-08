@@ -50,7 +50,7 @@ Eine unabhängige Windows-App zum Verwalten und Wechseln lokaler Codex-Konten, m
 
 [Code & Einrichtung](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme) · [Test-Installer v1.6.0 (unsigniert) und Prüfsummen](https://github.com/Momik-jpg/Codex-Simple-Accounts/releases/tag/v1.6.0) · [Wiederherstellung bei fehlerhaften Einstellungen](https://github.com/Momik-jpg/Codex-Simple-Accounts/pull/4).
 
-**Prüfnachweis:** [145 Windows- und 57 Offline-Tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47620746260/job/145991027007) im kombinierten Review-Stand, einschliesslich aktueller Screenreader-Beschriftungen nach Namensänderungen. Nicht derselbe Stand wie der Installer oben.
+**Prüfnachweis:** [145 Windows- und 57 Offline-Tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47620746260/job/145991027007) im kombinierten Review-Stand, einschliesslich aktueller Screenreader-Beschriftungen nach Namensänderungen. Nicht derselbe Stand wie der Installer oben. Ein separater [Windows-Installertest](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/48059113136) prüft v1.6.0 bei Erstinstallation, Upgrade von v1.5.5, Deinstallation und erneuter Installation.
 
 ### 🛰️ [Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame)
 **Interaktive Spielmechanik · C# / MonoGame**
@@ -79,12 +79,11 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 Ein Teamprototyp, der kommunale Baugesuche für die manuelle Prüfung vorsortiert. Im gemeinsamen Prüfstand bleiben Publikationsdatum und Frist unterscheidbar, und begonnene Notizen bleiben beim richtigen Gesuch.
 
-[Code & Projektbeschreibung](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme) · [Gemeinsamer Prüflauf mit Beispieldaten](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) · [Lokale Demo (Entwurf)](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28)
+[Code & Projektbeschreibung](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme) · [Gemeinsamer Prüflauf mit Beispieldaten](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) · [Arbeitsliste mit fiktiven Gesuchen ansehen](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/main/docs/arbeitsliste-vorschau.md)
 
-### Zwei weitere Einblicke ohne Installation
+### ToDo Manager ohne Installation
 
 - **ToDo Manager · C#**: [Konsolen-Demo](https://github.com/Momik-jpg/todo-manager-console/blob/2c97756308c918c14d1f8609d52dfb59c1328247/docs/demo-transcript.md) zeigt Suchen, Filtern und einen temporären Demo-Eintrag.
-- **Heimatschutz-Arbeitsliste**: [Bildschirmfoto aus dem Test](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/6209d693fee3e2da471911906c0d18a1e8fb1680/docs/arbeitsliste-vorschau.md) zeigt Suche und Fallstatus mit fiktiven Baugesuchen.
 
 ## Gemeinsam besser bauen 🌿
 
@@ -120,15 +119,14 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 ### Selected projects
 
 - **[Exam Countdown](https://github.com/Momik-jpg/TestColdown):** an Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs. [App screenshots, no installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Android beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15). [Encrypted `.ecbkp` export after rotation and verified restore](https://github.com/Momik-jpg/TestColdown/actions/runs/47621111124/job/145993377003) on an Android 14 emulator with fictional data, separate from the beta release.
-- **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned v1.6.0 test installer and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts/releases/tag/v1.6.0). [145 Windows tests and 57 offline tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47620746260/job/145991027007) in the combined review build, including current screen-reader labels after profile renames. Not the same build as the installer above.
+- **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned v1.6.0 test installer and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts/releases/tag/v1.6.0). [145 Windows tests and 57 offline tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47620746260/job/145991027007) in the combined review build, including current screen-reader labels after profile renames. Not the same build as the installer above. A separate [Windows installer test](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/48059113136) verifies clean installation, upgrade from v1.5.5, uninstall and reinstall for v1.6.0.
 - **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered gameplay preview (CI)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png).
 - **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts. [Results for five country splits](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg).
-- **[Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB):** a Node.js/SQLite team project for preparing municipal building applications for manual review. The [combined review run](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) uses sample data to verify that dates stay distinguishable and draft notes follow the right case. [Local demo instructions (draft)](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28).
+- **[Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB):** a Node.js/SQLite team project for preparing municipal building applications for manual review. The [combined review run](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) uses sample data to verify that dates stay distinguishable and draft notes follow the right case. [Worklist preview with fictional applications](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/main/docs/arbeitsliste-vorschau.md).
 
-### Two more previews, no installation
+### ToDo Manager preview
 
 - **ToDo Manager · C#**: [Console transcript](https://github.com/Momik-jpg/todo-manager-console/blob/2c97756308c918c14d1f8609d52dfb59c1328247/docs/demo-transcript.md) covering search, filtering and a temporary demo task.
-- **Heritage-protection worklist**: [Browser screenshot](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/6209d693fee3e2da471911906c0d18a1e8fb1680/docs/arbeitsliste-vorschau.md) using fictional planning applications.
 
 ### Open-source participation
 
