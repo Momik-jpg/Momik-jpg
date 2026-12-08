@@ -72,7 +72,7 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 **Grenze:** Das Demo-Sample mit 1'000 Zeilen ist nicht repräsentativ; die Ergebnisse sind keine belastbare globale Emissionsprognose.
 
-[Ergebnisse für fünf Länderaufteilungen](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg) · [Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierung mit einfacher Vergleichsmethode (PR)](https://github.com/Momik-jpg/LB259/pull/3)
+[Ergebnisse für fünf Länderaufteilungen](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg) · [Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierung mit einfacher Vergleichsmethode (PR)](https://github.com/Momik-jpg/LB259/pull/3) · [Validierungscode mit Länder-Holdout und Median-Baseline](https://github.com/Momik-jpg/LB259/blob/31c9ef46352087bccb87baaa3a546eb7292e1710/validate_model.py)
 
 ### 🏘️ [Baugesuche für den Heimatschutz Aargau](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB)
 **Quellen nachvollziehbar auswerten · JavaScript / Node.js / SQLite**
