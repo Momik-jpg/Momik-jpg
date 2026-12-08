@@ -1,4 +1,5 @@
 <picture>
+  <source media="(max-width: 600px)" type="image/webp" srcset="assets/profile-header-mobile.webp">
   <source media="(max-width: 600px)" srcset="assets/profile-header-mobile.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-header-workspace-hq.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-header-workspace-light.png">
@@ -23,6 +24,7 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 - [Codex Simple Accounts: Windows-Vorschau](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme)
 - [Orbit Defender: Spielszene](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png)
 - [CO₂-Analyse: Modellvergleich](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg)
+- [Heimatschutz Aargau: Quellen und Arbeitsliste](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme)
 
 <sub>Von der kleinen Idee bis zum überprüfbaren Ergebnis 🌱</sub>
 
@@ -34,6 +36,8 @@ Eine Android-App für Prüfungen, Stundenplan und Erinnerungen. Dazu kommen Widg
 **Technischer Schwerpunkt:** zeitabhängige Abläufe, Delta-Sync und lokal verschlüsselte iCal-Links.
 
 **Beispieltest:** Der [Android-14-Emulator](https://github.com/Momik-jpg/TestColdown/actions/runs/47621111124/job/145993377003) prüft den verschlüsselten `.ecbkp`-Export nach einer Drehung im Android-Dateidialog, lehnt ein falsches Passwort ab und bestätigt die Wiederherstellung nach Neustart. Das ist der Prüfstand mit fiktiven Daten, kein neuer Beta-Release.
+
+**Geprüft:** Im [Android-14-Emulatortest](https://github.com/Momik-jpg/TestColdown/actions/runs/47631259131) liess sich eine fiktive Prüfung offline speichern, bei 200 % Schrift im Querformat bearbeiten und nach dem Neustart wiederfinden. Geprüft wurde der integrierte Prüfstand, nicht das veröffentlichte Beta-APK.
 
 [App-Ansichten ohne Installation](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten) · [Code & Einrichtung](https://github.com/Momik-jpg/TestColdown#readme) · [Android-Beta 15](https://github.com/Momik-jpg/TestColdown/releases/tag/test-v1.6.15-beta.15)
 
@@ -55,6 +59,8 @@ Ein Arcade-Spiel mit Gegnern, Kollisionen, steigender Schwierigkeit und persiste
 
 **Mein Beitrag:** Beschädigte oder nicht lesbare Highscore-Dateien werden nicht überschrieben. [Regressionstests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) prüfen, dass die Originaldatei erhalten bleibt und nach der Reparatur neue Scores gespeichert werden können. [16 Tests im Merge-Build](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/38769822549/job/116542392514).
 
+**Bedienung im kleinen Fenster:** Im [automatischen Linux-Fenstertest](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/47751834950) bleiben die Steuerung und alle zehn Demo-Ranglistenplätze auch bei 480 × 640 Pixeln sichtbar.
+
 [Gerenderte Spielszene (CI-Vorschau)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png) · [Spielmenü mit Demo-Werten](https://github.com/Momik-jpg/orbit-defender-monogame/blob/60e8151acadd0e874e4e42cec2b66c5e495006f8/docs/orbit-defender-menu-small.png) · [Code, Steuerung & lokaler Start](https://github.com/Momik-jpg/orbit-defender-monogame#readme)
 
 ### 🌍 [CO₂-Datenanalyse](https://github.com/Momik-jpg/LB259)
@@ -68,6 +74,13 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 [Ergebnisse für fünf Länderaufteilungen](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg) · [Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierung mit einfacher Vergleichsmethode (PR)](https://github.com/Momik-jpg/LB259/pull/3)
 
+### 🏘️ [Baugesuche für den Heimatschutz Aargau](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB)
+**Quellen nachvollziehbar auswerten · JavaScript / Node.js / SQLite**
+
+Ein Teamprototyp, der kommunale Baugesuche für die manuelle Prüfung vorsortiert. Im gemeinsamen Prüfstand bleiben Publikationsdatum und Frist unterscheidbar, und begonnene Notizen bleiben beim richtigen Gesuch.
+
+[Code & Projektbeschreibung](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme) · [Gemeinsamer Prüflauf mit Beispieldaten](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) · [Lokale Demo (Entwurf)](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28)
+
 ### Zwei weitere Einblicke ohne Installation
 
 - **ToDo Manager · C#**: [Konsolen-Demo](https://github.com/Momik-jpg/todo-manager-console/blob/2c97756308c918c14d1f8609d52dfb59c1328247/docs/demo-transcript.md) zeigt Suchen, Filtern und einen temporären Demo-Eintrag.
@@ -77,7 +90,7 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 Ich arbeite auch an bestehenden Open-Source-Projekten mit:
 
-- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** Im Review habe ich fehlerhafte OpenAPI-Referenzen und einen Fehler bei verschachtelten Referenzen zwischen Dateien gefunden. Vor dem Merge ergänzte der Maintainer Korrekturen und [Regressionstests](https://github.com/worldline/devview/commit/fa78338).
+- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** Im Review habe ich fehlerhafte OpenAPI-Referenzen und einen Fehler bei verschachtelten Referenzen zwischen Dateien gefunden. Vor dem Merge ergänzte der Maintainer [die Prüfung der Referenzpfade](https://github.com/worldline/devview/commit/ead88d9b31a684622a212b2e668c3602141480f1) und [die relative Auflösung verschachtelter Referenzen](https://github.com/worldline/devview/commit/fa78338cdffe3cadf2dd8cdefb06a241bae7d0b2), jeweils mit Regressionstests.
 - **[UMR · Java / Forge](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod):** gemeinsames Minecraft-Mod-Projekt mit Aleksandar Nikolic. Ich habe die Client-Registrierung vom gemeinsamen Mod-Einstieg getrennt und die Grenze mit [Regressionstests](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod/pull/3) abgesichert.
 
 Kleine Beiträge zählen für mich, wenn sie das Projekt verständlicher, zuverlässiger oder leichter wartbar machen.
@@ -110,6 +123,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 - **[Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts):** an independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow. [Unsigned v1.6.0 test installer and checksums](https://github.com/Momik-jpg/Codex-Simple-Accounts/releases/tag/v1.6.0). [145 Windows tests and 57 offline tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/47620746260/job/145991027007) in the combined review build, including current screen-reader labels after profile renames. Not the same build as the installer above.
 - **[Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame):** a C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact. [Rendered gameplay preview (CI)](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png).
 - **[CO₂ Data Analysis](https://github.com/Momik-jpg/LB259):** a Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups. The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts. [Results for five country splits](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg).
+- **[Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB):** a Node.js/SQLite team project for preparing municipal building applications for manual review. The [combined review run](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) uses sample data to verify that dates stay distinguishable and draft notes follow the right case. [Local demo instructions (draft)](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/pull/28).
 
 ### Two more previews, no installation
 
@@ -118,7 +132,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 
 ### Open-source participation
 
-- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** I found two reference-resolution defects in review. The maintainer added fixes and [regression tests](https://github.com/worldline/devview/commit/fa78338) before merging.
+- **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** I found two reference-resolution defects in review. The maintainer added [validation of reference paths](https://github.com/worldline/devview/commit/ead88d9b31a684622a212b2e668c3602141480f1) and [resolution relative to the containing document](https://github.com/worldline/devview/commit/fa78338cdffe3cadf2dd8cdefb06a241bae7d0b2), with regression tests, before merging.
 - **[UMR · Java / Forge](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod/pull/3):** a Minecraft mod built with Aleksandar Nikolic. I separated client-only registration from the common entry point and added regression tests.
 
 ### How I work
