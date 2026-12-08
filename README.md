@@ -64,7 +64,7 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 **Grenze:** Das Demo-Sample mit 1'000 Zeilen ist nicht repräsentativ; die Ergebnisse sind keine belastbare globale Emissionsprognose.
 
-[Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierung mit einfacher Vergleichsmethode (PR)](https://github.com/Momik-jpg/LB259/pull/3)
+[Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme) · [Validierungscode mit Länder-Holdout und Median-Baseline](https://github.com/Momik-jpg/LB259/blob/31c9ef46352087bccb87baaa3a546eb7292e1710/validate_model.py)
 
 ## Gemeinsam besser bauen 🌿
 
