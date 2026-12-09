@@ -83,9 +83,10 @@ Ein Teamprototyp, der kommunale Baugesuche für die manuelle Prüfung vorsortier
 
 [Code & Projektbeschreibung](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme) · [Gemeinsamer Prüflauf mit Beispieldaten](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/actions/runs/47651319930) · [Arbeitsliste mit fiktiven Gesuchen ansehen](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB/blob/main/docs/arbeitsliste-vorschau.md)
 
-### ToDo Manager ohne Installation
+### ToDo Manager ausprobieren
 
 - **ToDo Manager · C#**: [Konsolen-Demo](https://github.com/Momik-jpg/todo-manager-console/blob/2c97756308c918c14d1f8609d52dfb59c1328247/docs/demo-transcript.md) zeigt Suchen, Filtern und einen temporären Demo-Eintrag.
+- [Portable Vorschau unter Windows oder Linux starten](https://github.com/Momik-jpg/todo-manager-console/blob/main/docs/demo-package.md). Die Demo braucht die .NET 10 Runtime, verwendet fiktive Aufgaben und verwirft Änderungen beim Beenden.
 
 ## Gemeinsam besser bauen 🌿
 
@@ -129,6 +130,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 ### ToDo Manager preview
 
 - **ToDo Manager · C#**: [Console transcript](https://github.com/Momik-jpg/todo-manager-console/blob/2c97756308c918c14d1f8609d52dfb59c1328247/docs/demo-transcript.md) covering search, filtering and a temporary demo task.
+- [Run the portable preview on Windows or Linux](https://github.com/Momik-jpg/todo-manager-console/blob/main/docs/demo-package.md). The demo requires the .NET 10 runtime, uses fictional tasks and discards changes on exit.
 
 ### Open-source participation
 
