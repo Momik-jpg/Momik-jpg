@@ -158,21 +158,26 @@ def number(value: int, lang: str) -> str:
     return text.replace(",", "'") if lang == "de" else text
 
 
-def style(travel: int) -> str:
+def style(travel: int, shot: int = 140) -> str:
     return f"""<style>
-.cell{{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.2,.8,.2,1) both}}
+.cell,.hit{{transform-box:fill-box;transform-origin:center}}
+.cell{{animation:pop .55s cubic-bezier(.2,.8,.2,1) both}}
 @keyframes pop{{from{{opacity:0;transform:scale(.2)}}to{{opacity:1;transform:scale(1)}}}}
+.hit{{animation:pop .55s cubic-bezier(.2,.8,.2,1) both,hit 10s ease-out infinite}}
+@keyframes hit{{0%{{transform:scale(1)}}1.5%{{transform:scale(1.5)}}4%{{transform:scale(1)}}100%{{transform:scale(1)}}}}
+.shot{{transform-box:fill-box;animation:shoot .6s linear infinite}}
+@keyframes shoot{{from{{transform:translateY(0);opacity:1}}to{{transform:translateY(-{shot}px);opacity:0}}}}
 .ship{{animation:fly 10s linear infinite}}
 @keyframes fly{{0%{{transform:translateX(0);opacity:0}}2%{{opacity:1}}36%{{transform:translateX({travel}px);opacity:1}}40%{{transform:translateX({travel}px);opacity:0}}100%{{transform:translateX({travel}px);opacity:0}}}}
 .bar{{transform-box:fill-box;transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}}
 @keyframes grow{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
-@media (prefers-reduced-motion: reduce){{.cell,.ship,.bar{{animation:none}}}}
+@media (prefers-reduced-motion: reduce){{.cell,.hit,.ship,.bar{{animation:none}}.shot{{display:none}}}}
 </style>"""
 
 
-def card(width: int, height: int, t: dict, aria: str, travel: int) -> str:
+def card(width: int, height: int, t: dict, aria: str, travel: int, shot: int = 140) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="{esc(aria)}">
-{style(travel)}
+{style(travel, shot)}
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["card_a"]}"/><stop offset="1" stop-color="{t["card_b"]}"/></linearGradient>
 <radialGradient id="glow" cx="0.2" cy="0.1" r="0.7"><stop offset="0" stop-color="{t["glow"]}" stop-opacity="{t["glow_opacity"]}"/><stop offset="1" stop-color="{t["glow"]}" stop-opacity="0"/></radialGradient>
@@ -229,8 +234,9 @@ def calendar(weeks, x0: int, y0: int, cell: int, gap: int, words: dict, t: dict,
                 last_month = month
         offset = 7 - len(week) if col == 0 else 0
         for row, (_, _, level) in enumerate(week):
+            css = "hit" if level > 0 else "cell"
             out += (
-                f'<rect class="cell" style="animation-delay:{delay}ms" x="{x0 + col * step}" y="{y0 + (row + offset) * step}" '
+                f'<rect class="{css}" style="animation-delay:{delay}ms" x="{x0 + col * step}" y="{y0 + (row + offset) * step}" '
                 f'width="{cell}" height="{cell}" rx="{max(2, cell // 5)}" fill="{t["levels"][level]}"/>'
             )
     return out
@@ -240,11 +246,12 @@ def ship(x: int, y: int, t: dict, scale: float = 1.0) -> str:
     s = scale
     return (
         f'<g class="ship"><g transform="translate({x} {y}) scale({s})">'
-        f'<rect x="-70" y="7" width="58" height="4" rx="2" fill="url(#trail)"/>'
-        f'<rect x="-12" y="0" width="12" height="18" fill="{t["ship"]}"/>'
-        f'<rect x="0" y="5" width="18" height="8" fill="{t["cockpit"]}"/>'
-        f'<rect x="-6" y="-6" width="10" height="6" fill="{t["ship"]}"/>'
-        f'<rect x="-6" y="18" width="10" height="6" fill="{t["ship"]}"/>'
+        f'<rect x="-80" y="6" width="58" height="4" rx="2" fill="url(#trail)"/>'
+        f'<rect class="shot" x="-1.5" y="-22" width="3" height="10" rx="1.5" fill="{t["accent"]}"/>'
+        f'<rect class="shot" style="animation-delay:.3s" x="-1.5" y="-22" width="3" height="10" rx="1.5" fill="{t["accent"]}"/>'
+        f'<rect x="-18" y="0" width="12" height="14" fill="{t["ship"]}"/>'
+        f'<rect x="6" y="0" width="12" height="14" fill="{t["ship"]}"/>'
+        f'<rect x="-6" y="-8" width="12" height="24" fill="{t["cockpit"]}"/>'
         f"</g></g>"
     )
 
@@ -308,7 +315,7 @@ def mobile(summary: dict, lang: str, theme: str) -> str:
     width, height = 720, 700
     cell, gap = 24, 4
     travel = len(weeks or range(23)) * (cell + gap) + 30
-    out = card(width, height, t, words["aria"], travel)
+    out = card(width, height, t, words["aria"], travel, shot=200)
     out += f'<rect x="36" y="44" width="40" height="6" rx="3" fill="{t["accent"]}"/>'
     out += f'<text x="88" y="53" font-family="{MONO}" font-size="19" font-weight="600" fill="{t["accent"]}" letter-spacing="1.5">{esc(words["title"])}</text>'
     out += stats([(36, 132), (376, 132), (36, 226), (376, 226)], summary, words, lang, t, 48)
