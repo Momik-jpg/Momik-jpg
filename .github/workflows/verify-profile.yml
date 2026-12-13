@@ -1,0 +1,47 @@
+name: Verify profile
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    # Weekly link check, Mondays 06:00 UTC, to catch links that break later.
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-profile-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  profile-check:
+    name: Profile README check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Run verify-profile.ps1
+        shell: pwsh
+        run: ./scripts/verify-profile.ps1
+
+  link-check:
+    name: Link check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check README links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 3
+            --retry-wait-time 5
+            --accept 200,206,429
+            README.md
+          fail: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
