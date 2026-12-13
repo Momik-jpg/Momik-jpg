@@ -20,6 +20,13 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 > **Ich suche ein IMS-Praktikum in der Applikationsentwicklung ab August 2027 in der Schweiz.**<br>
 > **Mein Fokus:** Kotlin und Android · C# und .NET · Python für Datenanalyse
 
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-de-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity/activity-de-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/activity-de-dark.svg">
+  <img alt="GitHub-Aktivität der letzten 12 Monate: Beitragskalender, Beiträge, Commits, Pull Requests, längste Serie und meistgenutzte Sprachen. Täglich automatisch aktualisiert." src="assets/activity/activity-de-light.svg" width="100%">
+</picture>
+
 <a name="projekte"></a>
 
 ## Ausgewählte Projekte
@@ -204,6 +211,13 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 
 > **I'm looking for an IMS application development internship in Switzerland starting August 2027.**<br>
 > **Focus:** Kotlin and Android · C# and .NET · Python for data analysis
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity/activity-en-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity/activity-en-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/activity-en-dark.svg">
+  <img alt="GitHub activity in the last 12 months: contribution calendar, contributions, commits, pull requests, longest streak and most used languages. Updated automatically every day." src="assets/activity/activity-en-light.svg" width="100%">
+</picture>
 
 ### Selected projects
 
