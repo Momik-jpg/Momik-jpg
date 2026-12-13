@@ -8,8 +8,7 @@
 
 <div align="center">
 
-# Hallo, ich bin Andrin. 🌱
-
+# Hallo, ich bin Andrin.
 Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeuge und Spiele – besonders gerne Software, die ein konkretes Problem im Alltag löst.
 
 `Kotlin` &nbsp; `Android` &nbsp; `C#` &nbsp; `.NET` &nbsp; `Python` &nbsp; `Jupyter`
@@ -18,23 +17,21 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 
 </div>
 
-> [!TIP]
 > **Ich suche ein IMS-Praktikum in der Applikationsentwicklung ab August 2027 in der Schweiz.**<br>
 > **Mein Fokus:** Kotlin und Android · C# und .NET · Python für Datenanalyse
 
 <a name="projekte"></a>
 
-## Ausgewählte Projekte ✨
-
+## Ausgewählte Projekte
 Direkt ansehen, ohne etwas zu installieren:
 
-- 📱 [Prüfungs-Countdown: App-Ansichten](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten)
-- 🪟 [Codex Simple Accounts: Windows-Vorschau](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme)
-- 🎮 [Orbit Defender: Spielszene](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png)
-- 📈 [CO₂-Analyse: Modellvergleich](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg)
-- 🗂️ [Heimatschutz Aargau: Quellen und Arbeitsliste](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme)
+- [Prüfungs-Countdown: App-Ansichten](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten)
+- [Codex Simple Accounts: Windows-Vorschau](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme)
+- [Orbit Defender: Spielszene](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png)
+- [CO₂-Analyse: Modellvergleich](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg)
+- [Heimatschutz Aargau: Quellen und Arbeitsliste](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme)
 
-<sub>Von der kleinen Idee bis zum überprüfbaren Ergebnis 🌱 · Die Prüfnachweise unter jedem Projekt lassen sich aufklappen.</sub>
+<sub>Von der kleinen Idee bis zum überprüfbaren Ergebnis · Die Prüfnachweise unter jedem Projekt lassen sich aufklappen.</sub>
 
 <br>
 
@@ -45,7 +42,7 @@ Direkt ansehen, ohne etwas zu installieren:
   <img alt="Projekt 1 von 5: TestColdown · Kotlin, Android, iCal" src="assets/covers/testcoldown-light.svg" width="100%">
 </picture></a>
 
-### 📚 [Prüfungs-Countdown](https://github.com/Momik-jpg/TestColdown)
+### [Prüfungs-Countdown](https://github.com/Momik-jpg/TestColdown)
 **Schulalltag organisieren · Kotlin / Android**
 
 Eine Android-App für Prüfungen, Stundenplan und Erinnerungen. Dazu kommen Widgets, Notenberechnung und iCal-Synchronisation.
@@ -72,7 +69,7 @@ Eine Android-App für Prüfungen, Stundenplan und Erinnerungen. Dazu kommen Widg
   <img alt="Projekt 2 von 5: Codex-Simple-Accounts · C#, .NET, Windows" src="assets/covers/codex-simple-accounts-light.svg" width="100%">
 </picture></a>
 
-### 🧰 [Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts)
+### [Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts)
 **Lokale Windows-Werkzeuge · C# / .NET**
 
 Eine unabhängige Windows-App zum Verwalten und Wechseln lokaler Codex-Konten, mit Tray-Menü und Aufgabenrouter für die Modell- und Denkstufenwahl.
@@ -97,7 +94,7 @@ Eine unabhängige Windows-App zum Verwalten und Wechseln lokaler Codex-Konten, m
   <img alt="Projekt 3 von 5: orbit-defender-monogame · C#, MonoGame" src="assets/covers/orbit-defender-light.svg" width="100%">
 </picture></a>
 
-### 🛰️ [Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame)
+### [Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame)
 **Interaktive Spielmechanik · C# / MonoGame**
 
 Ein Arcade-Spiel mit Gegnern, Kollisionen, steigender Schwierigkeit und persistenten Highscores.
@@ -124,14 +121,13 @@ Ein Arcade-Spiel mit Gegnern, Kollisionen, steigender Schwierigkeit und persiste
   <img alt="Projekt 4 von 5: LB259 · Python, scikit-learn, Jupyter" src="assets/covers/co2-analysis-light.svg" width="100%">
 </picture></a>
 
-### 🌍 [CO₂-Datenanalyse](https://github.com/Momik-jpg/LB259)
+### [CO₂-Datenanalyse](https://github.com/Momik-jpg/LB259)
 **Modelle kritisch auswerten · Python / scikit-learn / Jupyter**
 
 Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche lineare Regression und Entscheidungsbäume und prüfe die Modelle auf getrennten Ländergruppen.
 
 **Mein Beitrag:** Datenbereinigung, explorative Analyse, Modellvergleich und strengere Ländergruppen-Validierung.
 
-> [!NOTE]
 > **Grenze:** Das Demo-Sample mit 1'000 Zeilen ist nicht repräsentativ; die Ergebnisse sind keine belastbare globale Emissionsprognose.
 
 [Ergebnisse für fünf Länderaufteilungen](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg) · [Notebooks & Reproduktion](https://github.com/Momik-jpg/LB259#readme)
@@ -152,7 +148,7 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
   <img alt="Projekt 5 von 5: Projekt-Heimatschutz-ANAMB · Node.js, SQLite" src="assets/covers/heimatschutz-light.svg" width="100%">
 </picture></a>
 
-### 🏘️ [Baugesuche für den Heimatschutz Aargau](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB)
+### [Baugesuche für den Heimatschutz Aargau](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB)
 **Quellen nachvollziehbar auswerten · JavaScript / Node.js / SQLite**
 
 Ein Teamprototyp, der kommunale Baugesuche für die manuelle Prüfung vorsortiert. Im gemeinsamen Prüfstand bleiben Publikationsdatum und Frist unterscheidbar, und begonnene Notizen bleiben beim richtigen Gesuch.
@@ -165,8 +161,7 @@ Ein Teamprototyp, der kommunale Baugesuche für die manuelle Prüfung vorsortier
 
 <a name="open-source"></a>
 
-## Gemeinsam besser bauen 🌿
-
+## Gemeinsam besser bauen
 Ich arbeite auch an bestehenden Open-Source-Projekten mit:
 
 - **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** Im Review habe ich fehlerhafte OpenAPI-Referenzen und einen Fehler bei verschachtelten Referenzen zwischen Dateien gefunden. Vor dem Merge ergänzte der Maintainer [die Prüfung der Referenzpfade](https://github.com/worldline/devview/commit/ead88d9b31a684622a212b2e668c3602141480f1) und [die relative Auflösung verschachtelter Referenzen](https://github.com/worldline/devview/commit/fa78338cdffe3cadf2dd8cdefb06a241bae7d0b2), jeweils mit Regressionstests.
@@ -207,7 +202,6 @@ Aktuell vertiefe ich automatisierte Tests, wartbare Architektur und die Qualitä
 
 I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utilities and games, with a focus on software that solves practical problems.
 
-> [!TIP]
 > **I'm looking for an IMS application development internship in Switzerland starting August 2027.**<br>
 > **Focus:** Kotlin and Android · C# and .NET · Python for data analysis
 
@@ -220,7 +214,7 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
   <img alt="Project 1 of 5: TestColdown · Kotlin, Android, iCal" src="assets/covers/testcoldown-light.svg" width="100%">
 </picture></a>
 
-#### 📚 [Exam Countdown](https://github.com/Momik-jpg/TestColdown)
+#### [Exam Countdown](https://github.com/Momik-jpg/TestColdown)
 
 An Android app for exams, schedules, reminders, widgets and iCal synchronisation. Technical focus: time-based behaviour, delta sync and encrypted local calendar URLs.
 
@@ -235,7 +229,7 @@ An Android app for exams, schedules, reminders, widgets and iCal synchronisation
   <img alt="Project 2 of 5: Codex-Simple-Accounts · C#, .NET, Windows" src="assets/covers/codex-simple-accounts-light.svg" width="100%">
 </picture></a>
 
-#### 🧰 [Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts)
+#### [Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts)
 
 An independent Windows utility for managing local Codex accounts, with a tray menu and task routing for model and reasoning effort selection. Technical focus: DPAPI encryption, atomic authentication replacement and a cancellable switching flow.
 
@@ -250,7 +244,7 @@ An independent Windows utility for managing local Codex accounts, with a tray me
   <img alt="Project 3 of 5: orbit-defender-monogame · C#, MonoGame" src="assets/covers/orbit-defender-light.svg" width="100%">
 </picture></a>
 
-#### 🛰️ [Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame)
+#### [Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame)
 
 A C# / MonoGame arcade game. I added [a fix and regression tests](https://github.com/Momik-jpg/orbit-defender-monogame/pull/3) that keep damaged or unreadable high-score data intact.
 
@@ -265,11 +259,10 @@ A C# / MonoGame arcade game. I added [a fix and regression tests](https://github
   <img alt="Project 4 of 5: LB259 · Python, scikit-learn, Jupyter" src="assets/covers/co2-analysis-light.svg" width="100%">
 </picture></a>
 
-#### 🌍 [CO₂ Data Analysis](https://github.com/Momik-jpg/LB259)
+#### [CO₂ Data Analysis](https://github.com/Momik-jpg/LB259)
 
 A Python school project using Our World in Data. My contribution includes data cleaning, exploratory analysis, model comparison and validation on separate country groups.
 
-> [!NOTE]
 > The 1,000-row demo sample is not representative and does not support reliable global emissions forecasts.
 
 [Results for five country splits](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg)
@@ -281,7 +274,7 @@ A Python school project using Our World in Data. My contribution includes data c
   <img alt="Project 5 of 5: Projekt-Heimatschutz-ANAMB · Node.js, SQLite" src="assets/covers/heimatschutz-light.svg" width="100%">
 </picture></a>
 
-#### 🏘️ [Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB)
+#### [Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB)
 
 A Node.js/SQLite team project for preparing municipal building applications for manual review.
 
