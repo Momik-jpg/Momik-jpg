@@ -1,0 +1,47 @@
+name: Profile activity
+
+# Renders the animated activity card (assets/activity/*.svg) from the GitHub
+# GraphQL API and commits it when the numbers changed.
+
+on:
+  schedule:
+    - cron: '17 4 * * *'   # daily, 04:17 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/generate-activity.py
+      - .github/workflows/profile-activity.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  render:
+    name: Render activity card
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Render cards
+        run: python scripts/generate-activity.py --user "${{ github.repository_owner }}"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit when changed
+        run: |
+          git add assets/activity
+          if git diff --cached --quiet; then
+            echo "Activity card unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh the profile activity card"
+          git push
