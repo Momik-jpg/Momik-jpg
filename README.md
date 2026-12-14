@@ -30,24 +30,14 @@ Ich bin IMS-Schüler aus dem Aargau. Ich entwickle Android-Apps, Windows-Werkzeu
 <a name="projekte"></a>
 
 ## Ausgewählte Projekte
-Direkt ansehen, ohne etwas zu installieren:
 
-- [Prüfungs-Countdown: App-Ansichten](https://testcoldown-work-30min.andrin875272.chatgpt.site/#ansichten)
-- [Codex Simple Accounts: Windows-Vorschau](https://github.com/Momik-jpg/Codex-Simple-Accounts#readme)
-- [Orbit Defender: Spielszene](https://github.com/Momik-jpg/orbit-defender-monogame/blob/345fae53770c675ed56af5187ca3e5a0aba035e2/docs/orbit-defender-gameplay.png)
-- [CO₂-Analyse: Modellvergleich](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg)
-- [Heimatschutz Aargau: Quellen und Arbeitsliste](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB#readme)
-
-<sub>Von der kleinen Idee bis zum überprüfbaren Ergebnis · Die Prüfnachweise unter jedem Projekt lassen sich aufklappen.</sub>
-
-<br>
-
-<a href="https://github.com/Momik-jpg/TestColdown"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/testcoldown-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/testcoldown-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/testcoldown-dark.svg">
-  <img alt="Projekt 1 von 5: TestColdown · Kotlin, Android, iCal" src="assets/covers/testcoldown-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/testcoldown-light.svg">
+  <img alt="Projekt 1 von 5: TestColdown · Kotlin, Android, iCal" src="assets/covers/testcoldown-dark.svg" width="100%">
+</picture>
 
 ### [Prüfungs-Countdown](https://github.com/Momik-jpg/TestColdown)
 **Schulalltag organisieren · Kotlin / Android**
@@ -69,12 +59,13 @@ Eine Android-App für Prüfungen, Stundenplan und Erinnerungen. Dazu kommen Widg
 
 <br>
 
-<a href="https://github.com/Momik-jpg/Codex-Simple-Accounts"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/codex-simple-accounts-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/codex-simple-accounts-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/codex-simple-accounts-dark.svg">
-  <img alt="Projekt 2 von 5: Codex-Simple-Accounts · C#, .NET, Windows" src="assets/covers/codex-simple-accounts-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/codex-simple-accounts-light.svg">
+  <img alt="Projekt 2 von 5: Codex-Simple-Accounts · C#, .NET, Windows" src="assets/covers/codex-simple-accounts-dark.svg" width="100%">
+</picture>
 
 ### [Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts)
 **Lokale Windows-Werkzeuge · C# / .NET**
@@ -94,12 +85,13 @@ Eine unabhängige Windows-App zum Verwalten und Wechseln lokaler Codex-Konten, m
 
 <br>
 
-<a href="https://github.com/Momik-jpg/orbit-defender-monogame"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/orbit-defender-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/orbit-defender-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/orbit-defender-dark.svg">
-  <img alt="Projekt 3 von 5: orbit-defender-monogame · C#, MonoGame" src="assets/covers/orbit-defender-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/orbit-defender-light.svg">
+  <img alt="Projekt 3 von 5: orbit-defender-monogame · C#, MonoGame" src="assets/covers/orbit-defender-dark.svg" width="100%">
+</picture>
 
 ### [Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame)
 **Interaktive Spielmechanik · C# / MonoGame**
@@ -121,12 +113,13 @@ Ein Arcade-Spiel mit Gegnern, Kollisionen, steigender Schwierigkeit und persiste
 
 <br>
 
-<a href="https://github.com/Momik-jpg/LB259"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/co2-analysis-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/co2-analysis-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/co2-analysis-dark.svg">
-  <img alt="Projekt 4 von 5: LB259 · Python, scikit-learn, Jupyter" src="assets/covers/co2-analysis-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/co2-analysis-light.svg">
+  <img alt="Projekt 4 von 5: LB259 · Python, scikit-learn, Jupyter" src="assets/covers/co2-analysis-dark.svg" width="100%">
+</picture>
 
 ### [CO₂-Datenanalyse](https://github.com/Momik-jpg/LB259)
 **Modelle kritisch auswerten · Python / scikit-learn / Jupyter**
@@ -148,12 +141,13 @@ Ein Schulprojekt mit öffentlichen Daten von Our World in Data. Ich vergleiche l
 
 <br>
 
-<a href="https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/heimatschutz-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/heimatschutz-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/heimatschutz-dark.svg">
-  <img alt="Projekt 5 von 5: Projekt-Heimatschutz-ANAMB · Node.js, SQLite" src="assets/covers/heimatschutz-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/heimatschutz-light.svg">
+  <img alt="Projekt 5 von 5: Projekt-Heimatschutz-ANAMB · Node.js, SQLite" src="assets/covers/heimatschutz-dark.svg" width="100%">
+</picture>
 
 ### [Baugesuche für den Heimatschutz Aargau](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB)
 **Quellen nachvollziehbar auswerten · JavaScript / Node.js / SQLite**
@@ -174,8 +168,6 @@ Ich arbeite auch an bestehenden Open-Source-Projekten mit:
 - **[DevView · Kotlin / OpenAPI](https://github.com/worldline/devview/pull/131):** Im Review habe ich fehlerhafte OpenAPI-Referenzen und einen Fehler bei verschachtelten Referenzen zwischen Dateien gefunden. Vor dem Merge ergänzte der Maintainer [die Prüfung der Referenzpfade](https://github.com/worldline/devview/commit/ead88d9b31a684622a212b2e668c3602141480f1) und [die relative Auflösung verschachtelter Referenzen](https://github.com/worldline/devview/commit/fa78338cdffe3cadf2dd8cdefb06a241bae7d0b2), jeweils mit Regressionstests.
 - **[UMR · Java / Forge](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod):** gemeinsames Minecraft-Mod-Projekt mit Aleksandar Nikolic. Ich habe die Client-Registrierung vom gemeinsamen Mod-Einstieg getrennt und die Grenze mit [Regressionstests](https://github.com/AleksZyro/UMR-Useless-mobs-reworked-Mod/pull/3) abgesichert.
 
-Kleine Beiträge zählen für mich, wenn sie das Projekt verständlicher, zuverlässiger oder leichter wartbar machen.
-
 <a name="arbeitsweise"></a>
 
 ## Wie ich arbeite
@@ -186,17 +178,6 @@ Kleine Beiträge zählen für mich, wenn sie das Projekt verständlicher, zuverl
 4. **Dokumentieren:** Einrichtung, Entscheidungen und bekannte Grenzen erklären.
 
 Aktuell vertiefe ich automatisierte Tests, wartbare Architektur und die Qualität von Releases.
-
-<div align="center">
-
-<br>
-
-**Offen für ein IMS-Praktikum in der Applikationsentwicklung ab August 2027.**<br>
-[Alle Repositories ansehen](https://github.com/Momik-jpg?tab=repositories)
-
-<br>
-
-</div>
 
 ---
 
@@ -221,12 +202,13 @@ I'm an IMS student from Aargau, Switzerland. I build Android apps, Windows utili
 
 ### Selected projects
 
-<a href="https://github.com/Momik-jpg/TestColdown"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/testcoldown-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/testcoldown-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/testcoldown-dark.svg">
-  <img alt="Project 1 of 5: TestColdown · Kotlin, Android, iCal" src="assets/covers/testcoldown-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/testcoldown-light.svg">
+  <img alt="Project 1 of 5: TestColdown · Kotlin, Android, iCal" src="assets/covers/testcoldown-dark.svg" width="100%">
+</picture>
 
 #### [Exam Countdown](https://github.com/Momik-jpg/TestColdown)
 
@@ -236,12 +218,13 @@ An Android app for exams, schedules, reminders, widgets and iCal synchronisation
 
 **Verified:** [Encrypted `.ecbkp` export after rotation and verified restore](https://github.com/Momik-jpg/TestColdown/actions/runs/47621111124/job/145993377003) on an Android 14 emulator with fictional data, separate from the beta release.
 
-<a href="https://github.com/Momik-jpg/Codex-Simple-Accounts"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/codex-simple-accounts-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/codex-simple-accounts-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/codex-simple-accounts-dark.svg">
-  <img alt="Project 2 of 5: Codex-Simple-Accounts · C#, .NET, Windows" src="assets/covers/codex-simple-accounts-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/codex-simple-accounts-light.svg">
+  <img alt="Project 2 of 5: Codex-Simple-Accounts · C#, .NET, Windows" src="assets/covers/codex-simple-accounts-dark.svg" width="100%">
+</picture>
 
 #### [Codex Simple Accounts](https://github.com/Momik-jpg/Codex-Simple-Accounts)
 
@@ -251,12 +234,13 @@ An independent Windows utility for managing local Codex accounts, with a tray me
 
 **Verified:** [173 Windows .NET tests and 57 offline Python tests](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/48134000672/job/147717449600) passed on `main`. The native task dialog stays open and supports retry when its router files are missing. A separate [Windows installer test](https://github.com/Momik-jpg/Codex-Simple-Accounts/actions/runs/48059113136) verifies clean installation, upgrade from v1.5.5, uninstall and reinstall for v1.6.0.
 
-<a href="https://github.com/Momik-jpg/orbit-defender-monogame"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/orbit-defender-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/orbit-defender-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/orbit-defender-dark.svg">
-  <img alt="Project 3 of 5: orbit-defender-monogame · C#, MonoGame" src="assets/covers/orbit-defender-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/orbit-defender-light.svg">
+  <img alt="Project 3 of 5: orbit-defender-monogame · C#, MonoGame" src="assets/covers/orbit-defender-dark.svg" width="100%">
+</picture>
 
 #### [Orbit Defender](https://github.com/Momik-jpg/orbit-defender-monogame)
 
@@ -266,12 +250,13 @@ A C# / MonoGame arcade game. I added [a fix and regression tests](https://github
 
 **Verified:** The [Linux OpenGL test with a virtual SDL controller](https://github.com/Momik-jpg/orbit-defender-monogame/actions/runs/48133999530/job/147717447792) verifies that reconnecting with Start held keeps the game paused until a new press.
 
-<a href="https://github.com/Momik-jpg/LB259"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/co2-analysis-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/co2-analysis-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/co2-analysis-dark.svg">
-  <img alt="Project 4 of 5: LB259 · Python, scikit-learn, Jupyter" src="assets/covers/co2-analysis-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/co2-analysis-light.svg">
+  <img alt="Project 4 of 5: LB259 · Python, scikit-learn, Jupyter" src="assets/covers/co2-analysis-dark.svg" width="100%">
+</picture>
 
 #### [CO₂ Data Analysis](https://github.com/Momik-jpg/LB259)
 
@@ -281,12 +266,13 @@ A Python school project using Our World in Data. My contribution includes data c
 
 [Results for five country splits](https://github.com/Momik-jpg/LB259/blob/64ecce8317f31e9b81c3ea503a67dd38fb67c709/plots/country-holdout-sensitivity.svg)
 
-<a href="https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB"><picture>
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/covers/heimatschutz-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/covers/heimatschutz-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/covers/heimatschutz-dark.svg">
-  <img alt="Project 5 of 5: Projekt-Heimatschutz-ANAMB · Node.js, SQLite" src="assets/covers/heimatschutz-light.svg" width="100%">
-</picture></a>
+  <source media="(prefers-color-scheme: light)" srcset="assets/covers/heimatschutz-light.svg">
+  <img alt="Project 5 of 5: Projekt-Heimatschutz-ANAMB · Node.js, SQLite" src="assets/covers/heimatschutz-dark.svg" width="100%">
+</picture>
 
 #### [Heimatschutz Aargau prototype](https://github.com/Momik-jpg/Projekt-Heimatschutz-ANAMB)
 
